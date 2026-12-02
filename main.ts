@@ -6,10 +6,10 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One star. The free trial ended at eighteen; the bills auto-renew and
-// tech support is just me, Googling how to be a person.
+// One-star review: the free trial ended at eighteen; the bills
+// auto-renew and tech support is just me, Googling how to be a person.
 const ENTRY =
-  "One star. Adulthood's free trial ended at eighteen; now the bills auto-renew, and tech support is just me Googling how to be a person.";
+  "One-star review: adulthood's free trial ended at eighteen; now the bills auto-renew, and tech support is just me Googling how to be a person.";
 
 // The gate: /output/entry.txt must be UTF-8 text of 1 to 160 characters,
 // a single line of at most 25 words. Fail loudly instead of writing an
